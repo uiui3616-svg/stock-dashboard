@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>AI 주식 진입 전략 대시보드</title>
+  <style>
+    body {
+      background-color: #fff;
+      color: #111;
+      font-family: 'Malgun Gothic', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #f5f5f5;
+      padding: 1.5rem;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .section {
+      margin-bottom: 3rem;
+    }
+    .section h2 {
+      border-left: 6px solid #4a90e2;
+      padding-left: 0.75rem;
+      color: #333;
+      margin-bottom: 1rem;
+    }
+    .card {
+      background: #fefefe;
+      padding: 1rem;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+      border-radius: 8px;
+      margin-top: 1rem;
+    }
+    .commentary {
+      background-color: #f0f0f0;
+      padding: 1rem;
+      border-left: 4px solid #4a90e2;
+      margin-top: 1rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #f5f5f5;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📈 AI 기반 주식 진입 전략 대시보드</h1>
+    <p>환율, 경제지표, 섹터 분석 + 시장 해석 기반 전략 제시</p>
+  </header>
+
+  <div class="container">
+
+    <section class="section">
+      <h2>1. 환율 & 나스닥 지수</h2>
+      <div class="card">
+        <strong>USD/KRW 환율</strong>
+        <iframe src="https://widget.tradingview.com/embed-widget/symbol-overview/?locale=ko#%7B%22symbols%22%3A%5B%5B%22FX_IDC%3AUSDKRW%7C1D%22%5D%5D%2C%22width%22%3A%22100%25%22%2C%22height%22%3A500%2C%22colorTheme%22%3A%22light%22%7D"></iframe>
+      </div>
+      <div class="card">
+        <strong>NASDAQ 100 지수</strong>
+        <iframe src="https://widget.tradingview.com/embed-widget/symbol-overview/?locale=ko#%7B%22symbols%22%3A%5B%5B%22NASDAQ%3ANDX%7C1D%22%5D%5D%2C%22width%22%3A%22100%25%22%2C%22height%22%3A500%2C%22colorTheme%22%3A%22light%22%7D"></iframe>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>2. 주요 경제지표 발표 (호재/악재 분석 포함)</h2>
+      <div class="card">
+        <ul>
+          <li><strong>12월 12일 (예정):</strong> 미국 CPI 발표 → <span style="color: green;">예상치 하회 시 금리 인하 기대감으로 호재</span></li>
+          <li><strong>12월 13일 (예정):</strong> FOMC 기준금리 발표 → <span style="color: orange;">동결 예상이나, 매파적 발언 시 악재</span></li>
+          <li><strong>11월 30일 (발표):</strong> 미국 3분기 GDP 연율 <strong>5.2%</strong> (예상 4.9%) → <span style="color: red;">긴축 우려로 악재</span></li>
+          <li><strong>11월 CPI:</strong> 전년 대비 <strong>3.2%</strong> → <span style="color: green;">물가 안정 기대, 기술주에 호재</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. 섹터별 종목 분석 + 진입 전략 + 실적 해석</h2>
+
+      <div class="card">
+        <strong>AI 섹터: NVIDIA (NVDA)</strong>
+        <iframe src="https://widget.tradingview.com/embed-widget/symbol-overview/?locale=ko#%7B%22symbols%22%3A%5B%5B%22NASDAQ%3ANVDA%7C1D%22%5D%5D%2C%22width%22%3A%22100%25%22%2C%22height%22%3A500%2C%22colorTheme%22%3A%22light%22%7D"></iframe>
+        <div class="commentary">
+          <strong>실적:</strong> Q3 매출 $18.1B, 전년 대비 +206%<br>
+          <strong>매수:</strong> $460 이하 (조정 시 분할 접근)<br>
+          <strong>매도:</strong> $520 이상 (이익 실현 구간)<br>
+          <em>AI 수요 폭증 + GPU 확대 → 메타, 마이크로소프트 수요 증가. RSI 과열 구간 주의.</em>
+        </div>
+      </div>
+
+      <div class="card">
+        <strong>2차전지 & 전기차: Tesla (TSLA)</strong>
+        <iframe src="https://widget.tradingview.com/embed-widget/symbol-overview/?locale=ko#%7B%22symbols%22%3A%5B%5B%22NASDAQ%3ATSLA%7C1D%22%5D%5D%2C%22width%22%3A%22100%25%22%2C%22height%22%3A500%2C%22colorTheme%22%3A%22light%22%7D"></iframe>
+        <div class="commentary">
+          <strong>실적:</strong> EPS $0.66, 전년 대비 -37%<br>
+          <strong>매수:</strong> $225 부근<br>
+          <strong>매도:</strong> $260 이상<br>
+          <em>사이버트럭 기대 + 보조금 수혜 예상. 다만 단기 실적 부진으로 변동성 있음.</em>
+        </div>
+      </div>
+
+      <div class="card">
+        <strong>금융: Berkshire Hathaway (BRK.B)</strong>
+        <iframe src="https://widget.tradingview.com/embed-widget/symbol-overview/?locale=ko#%7B%22symbols%22%3A%5B%5B%22NYSE%3ABRK.B%7C1D%22%5D%5D%2C%22width%22%3A%22100%25%22%2C%22height%22%3A500%2C%22colorTheme%22%3A%22light%22%7D"></iframe>
+        <div class="commentary">
+          <strong>실적:</strong> 순이익 $10.8B, 전년 대비 +41%<br>
+          <strong>매수:</strong> $345 이하<br>
+          <strong>매도:</strong> $380 이상<br>
+          <em>가치주 매력 부각 + 금리 안정 → 보험·금융 포트폴리오 긍정적.</em>
+        </div>
+      </div>
+
+      <div class="card">
+        <strong>에너지: ExxonMobil (XOM)</strong>
+        <iframe src="https://widget.tradingview.com/embed-widget/symbol-overview/?locale=ko#%7B%22symbols%22%3A%5B%5B%22NYSE%3AXOM%7C1D%22%5D%5D%2C%22width%22%3A%22100%25%22%2C%22height%22%3A500%2C%22colorTheme%22%3A%22light%22%7D"></iframe>
+        <div class="commentary">
+          <strong>실적:</strong> EPS $2.25 (예상 부합)<br>
+          <strong>매수:</strong> $98 이하<br>
+          <strong>매도:</strong> $110 이상<br>
+          <em>유가 반등 기대 + 중동 긴장 고조 → 에너지 섹터 단기 상승 모멘텀.</em>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 AI 투자 전략 대시보드 | 데이터 출처: TradingView, Bloomberg, Reuters
+  </footer>
+</body>
+</html>
